@@ -3,13 +3,13 @@ const products = [
     {
         name: "Evening Dress",
         price: 2500,
-        image: "Evening dress.jpg",
+        image: "Evening Dress.jpg",
         category: "dresses"
     },
     {
         name: "Handbag",
         price: 3000,
-        image: "handbag.jpg",
+        image: "Handbag.jpg",
         category: "handbags"
     },
     
@@ -17,14 +17,14 @@ const products = [
         name: "Tote Bag",
         price: 3000,
         color: "Classic",
-        image: "tote bag.png",
+        image: "Tote Bags.png",
         category: "handbags"
     },
     {
         name: "Inspo Handbag",
         price: 3500,
         color: "Elegant",
-        image: "inspo handbag.png",
+        image: "Inspo Handbags.png",
         category: "handbags"
     },
 
@@ -39,28 +39,28 @@ const products = [
         name: "Gold High Heels",
         price: 2500,
         color: "Gold",
-        image: "gold heels.png",
+        image: "Gold High Heels.png",
         category: "shoes"
     },
     {
         name: "Cherry High Heels",
         price: 2500,
         color: "Cherry",
-        image: "cherry heels.png",
+        image: "Cherry High Heels.png",
         category: "shoes"
     },
     {
         name: "Silver High Heels",
         price: 2500,
         color: "Silver",
-        image: "silver heels.png",
+        image: "Silver High Heels.png",
         category: "shoes"
     },
     {
         name: "Cream High Heels",
         price: 2500,
         color: "Cream",
-        image: "cream heels.png",
+        image: "Cream High Heels.png",
         category: "shoes"
     },
 
@@ -70,75 +70,82 @@ const products = [
         image: "Summer Dress.jpg",
         category: "dresses"
     },
+    {
+        name: "Green Summer Dress",
+        price: 2500,
+        color: "Green",
+        image: "Green Summer Dress.png",
+        category:"dresses"
 
+    },
     {
         name: "Maroon Summer Dress",
         price: 2500,
         color: "Maroon",
-        image: "maroon summer dress.png",
+        image: "Maroon Summer Dress.png",
         category: "dresses"
     },
     {
-        name: "White Striped Summer Dress",
+        name: "White Stripped Summer Dress",
         price: 2500,
-        color: "White Striped",
-        image: "white striped dress.png",
+        color: "White Stripped",
+        image: "White Stripped Summer Dress.png",
         category: "dresses"
     },
     {
-        name: "Polka Dotted Summer Dress",
+        name: "Polka Dotted Dress",
         price: 2500,
         color: "Polka Dotted",
-        image: "polka dotted dress.png",
+        image: "Polka Dotted Dress.png",
         category: "dresses"
     },
     {
-        name: "Blue Striped Summer Dress",
+        name: "Blue Stripped Summer Dress",
         price: 2500,
-        color: "Blue Striped",
-        image: "blue striped dress.png",
+        color: "Blue Stripped",
+        image: "Blue Stripped Summer Dress.png",
         category: "dresses"
     },
     {
         name: "Blue Summer Dress",
         price: 2500,
         color: "Blue",
-        image: "blue summer dress.png",
+        image: "Blue Summer Dress.png",
         category: "dresses"
     },
     {
         name: "Brown Summer Dress",
         price: 2500,
         color: "Brown",
-        image: "brown summer dress.png",
+        image: "Brown Summer Dress.png",
         category: "dresses"
     },
     {
         name: "Cherry Summer Dress",
         price: 2500,
         color: "Cherry",
-        image: "cherry summer dress.png",
+        image: "Cherry Summer Dress.png",
         category: "dresses"
     },
     {
         name: "Cream Summer Dress",
         price: 2500,
         color: "Cream",
-        image: "cream summer dress.png",
+        image: "Cream Summer Dress.png",
         category: "dresses"
     },
     {
         name: "Dotted  Dress",
         price: 2500,
         color: "Dotted",
-        image: "dotted dress.png",
+        image: "Dotted Dress.png",
         category: "dresses"
     },
     {
         name: "Blue Evening Dress",
         price: 3500,
         color: "Blue",
-        image: "blue dress.png",
+        image: "Blue Evening Dress.png",
         category: "dresses"
     },
 
@@ -146,49 +153,49 @@ const products = [
         name: "Black Evening Dress",
         price: 3500,
         color: "Black",
-        image: "black dress.png",
+        image: "Black Dress.png",
         category: "dresses"
     },
     {
         name: "Red Evening Dress",
         price: 3500,
         color: "Red",
-        image: "red dress.png",
+        image: "Red Dress.png",
         category: "dresses"
     },
     {
         name: "Brown Evening Dress",
         price: 3500,
         color: "Brown",
-        image: "brown dress.png",
+        image: "Brown Dress.png",
         category: "dresses"
     },
     {
         name: "Cream Evening Dress",
         price: 3500,
         color: "Cream",
-        image: "cream dress.png",
+        image: "Cream Dress.png",
         category: "dresses"
     },
     {
         name: "Maroon Evening Dress",
         price: 3500,
         color: "Maroon",
-        image: "maroon dress.png",
+        image: "Maroon Dress.png",
         category: "dresses"
     },
     {
         name: "Navy Blue Evening Dress",
         price: 3500,
         color: "Navy Blue",
-        image: "navy blue dress.png",
+        image: "Navy Blue Dress.png",
         category: "dresses"
     },
     {
         name: "Pink Evening Dress",
         price: 3500,
         color: "Pink",
-        image: "pink dress.png",
+        image: "Pink Dress.png",
         category: "dresses"
     }
 ];
