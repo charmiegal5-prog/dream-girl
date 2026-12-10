@@ -67,7 +67,7 @@ const products = [
     {
         name: "Summer Dress",
         price: 2500,
-        image: "Summer Dress.jpg",
+        image: "Summer Dress.png",
         category: "dresses"
     },
     {
